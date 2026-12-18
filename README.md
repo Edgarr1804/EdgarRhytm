@@ -11,7 +11,7 @@ A humanized Roblox rhythm AutoPlay script built with a **VisionOSLib** glassmorp
 ## Loadstring
 
 ```lua
-loadstring(game:HttpGet("[https://raw.githubusercontent.com/Edgarr1804/EdgarRhytm/refs/heads/main/RhytmMain](https://raw.githubusercontent.com/Edgarr1804/EdgarRhytm/refs/heads/main/RhytmMain)"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Edgarr1804/EdgarRhytm/refs/heads/main/RhytmMain"))()
 ```
 
 ---
