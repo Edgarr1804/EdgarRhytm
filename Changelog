@@ -1,14 +1,15 @@
 Updated: Dec 18, 2026
 
 [V2] VisionOS Update
+~ Fixed Autoplay Spamming key issue
 ~ Changed UI to VisionOSLib glassmorphism with Dynamic Island pill
+~ Elevated UI sync thread to prevent Plugin capability errors
+~ Rebranded to Edgar Rhythm with LIVE status indicator
 + 3x2 quick preset grid (all presets visible at once)
 + Live Session monitor with song progress (%), Hits, Skip, and Miss
 + Global Timing Offset (-80ms to +80ms) & Humanize Hold Release
 + GitHub-synced Changelog tab & Appearance (Accent, Glass, Dock)
 + Background Auto Re-hook engine with zero RenderStepped stutter
-~ Elevated UI sync thread to prevent Plugin capability errors
-~ Rebranded to Edgar Rhythm with LIVE status indicator
 
 [V1] Initial Release
 + Core rhythm AutoPlay engine with automatic note timing
