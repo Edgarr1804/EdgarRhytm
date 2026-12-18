@@ -4,7 +4,7 @@
 ![UI](https://img.shields.io/badge/UI-VisionOSLib-38bdf8?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Live-22c55e?style=flat-square)
 
-A humanized Roblox rhythm AutoPlay script built with a **VisionOSLib** glassmorphism interface, Dynamic Island status pill, live session tracking, and background engine re-hooking.
+A Optimized Roblox Rhythm System V3 AutoPlay script built with a **VisionOSLib** glassmorphism interface, Dynamic Island status pill, live session tracking, and background engine re-hooking.
 
 ---
 
